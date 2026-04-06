@@ -1,0 +1,20 @@
+[package]
+name = "doti"
+version = "0.1.0"
+edition = "2024"
+description = "A fast, interactive TUI dotfiles manager with copy-based sync and secret scanning"
+license = "MIT"
+repository = "https://github.com/volcmen/doti"
+homepage = "https://github.com/volcmen/doti"
+keywords = ["dotfiles", "tui", "config", "sync"]
+categories = ["command-line-utilities"]
+readme = "README.md"
+exclude = ["assets/", ".github/", ".env"]
+
+[dependencies]
+ratatui = "0.30"
+crossterm = "0.29"
+walkdir = "2"
+anyhow = "1"
+similar = "2"
+toml = "0.8"
