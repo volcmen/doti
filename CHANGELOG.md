@@ -100,5 +100,5 @@ terminal UI. Read "Changed" before upgrading, several keys and defaults moved.
 Initial release: a two-tab TUI (tracked and untracked files) for copying dotfiles between
 `$HOME` and a repository, with diffs and a secret scanner.
 
-[0.2.0]: https://github.com/volcmen/doti/compare/c156824...main
-[0.1.0]: https://github.com/volcmen/doti/commit/c156824
+[0.2.0]: https://github.com/volcmen/doti/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/volcmen/doti/releases/tag/v0.1.0
