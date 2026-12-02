@@ -1,0 +1,64 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "format!(\"{a}\\n=====\\n{b}\")"
+---
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ──────────────────── /nvim ╮╭ Directory · .config/nvim · 2 tracked files ────────────────╮
+│  ▾ .config                       ≠1││ 1 in sync                                                  │
+│    ▾ nvim                        ≠1││ 1 differ                                                   │
+│      ≠ init.lua                repo││                                                            │
+│      ▾ lua                         ││ a, p and d act on every file in this directory             │
+│        ✓ plugins.lua               ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter expand  1/2 tab  space mark  / filter  a apply  p pull  d untrack  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 30-36 cyan+bold | 38-39 dim | 40-48 bold+dim | 49-99 dim
+ 2: 1-1 cyan+bold | 5-11 bold | 35-36 yellow | 38-38 dim | 99-99 dim
+ 3: 1-1 cyan+rev+bold | 2-6 rev | 7-10 rev+bold | 11-34 rev | 35-36 yellow+rev | 38-38 dim | 39-47 yellow | 99-99 dim
+ 4: 1-1 cyan+bold | 7-7 yellow | 33-36 yellow+dim | 38-38 dim | 99-99 dim
+ 5: 1-1 cyan+bold | 9-11 bold | 38-85 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 9-9 green | 11-21 dim | 38-38 dim | 99-99 dim
+ 7: 38-38 dim | 99-99 dim
+ 8: 38-38 dim | 99-99 dim
+ 9: 38-38 dim | 99-99 dim
+10: 38-38 dim | 99-99 dim
+11: 38-38 dim | 99-99 dim
+12: 38-99 dim
+13: 1-5 bold | 6-12 dim | 15-17 bold | 18-21 dim | 24-28 bold | 29-33 dim | 36-36 bold | 37-43 dim | 46-46 bold | 47-52 dim | 55-55 bold | 56-60 dim | 63-63 bold | 64-71 dim | 74-74 bold | 75-79 dim | 82-82 bold | 83-87 dim
+
+=====
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────── /nvimzzz ╮╭ Preview ───────────────────────────────────────────────────╮
+│ no matches                         ││ nothing selected                                           │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  1/2 tab  space mark  / filter  a apply  p pull  d untrack  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 27-36 cyan+bold | 38-39 dim | 40-46 bold+dim | 47-99 dim
+ 2: 1-11 dim | 38-55 dim | 99-99 dim
+ 3: 38-38 dim | 99-99 dim
+ 4: 38-38 dim | 99-99 dim
+ 5: 38-38 dim | 99-99 dim
+ 6: 38-38 dim | 99-99 dim
+ 7: 38-38 dim | 99-99 dim
+ 8: 38-38 dim | 99-99 dim
+ 9: 38-38 dim | 99-99 dim
+10: 38-38 dim | 99-99 dim
+11: 38-38 dim | 99-99 dim
+12: 38-99 dim
+13: 1-5 bold | 6-13 dim | 16-18 bold | 19-22 dim | 25-29 bold | 30-34 dim | 37-37 bold | 38-44 dim | 47-47 bold | 48-53 dim | 56-56 bold | 57-61 dim | 64-64 bold | 65-72 dim | 75-75 bold | 76-80 dim | 83-83 bold | 84-88 dim

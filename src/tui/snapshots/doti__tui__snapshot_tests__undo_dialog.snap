@@ -1,0 +1,45 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 100, 20)"
+---
+ doti  ~/dotfiles                                     ✓ 7  ≠ 1  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Preview · .config/kitty/kitty.conf · in sync, 196 B ───────╮
+│  ✓ .bashrc                         █│   1 │ font_family JetBrains Mono                           │
+│  ▾ .config                       ≠1█│   2 │ font_size 11                                         │
+│    ▾ git                           █│   3 │ background #101010                                   │
+│      ✓ config                      █│   4 │ foreground #d0d0d0                                   │
+│    ▾ git-╭ Undo · batch <batch-id> ──────────────────────────────────────────╮          │
+│      ✓ cl│ 1 file                                                                     │          │
+│    ▾ kitt│ Files changed since then are left alone.                                   │          │
+│      ✓ ki│                                                                            │          │
+│      ▾ th│ → system/.config/kitty/kitty.conf  restore previous content                │          │
+│        ✓ │                                                                            │          │
+│    ▾ nvim│                          [ Cancel ]   [ Confirm ]                          │          │
+│      ≠ in╰────────────────────────────────────────────────────────────────────────────╯          │
+│      ▾ lua                         █│                                                            │
+│        ✓ plugins.lua               █│                                                            │
+│  ✓ .gitconfig                      ││                                                            │
+│  ▾ .ssh                          !1││                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ y confirm  n/esc cancel  tab focus  enter press  j/k scroll                         Applied 1 file
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-46 bold+dim | 47-99 dim
+ 2: 1-1 cyan+bold | 3-3 green | 5-11 dim | 38-45 dim | 99-99 dim
+ 3: 1-1 cyan+bold | 5-11 bold | 35-36 yellow | 38-45 dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-9 bold | 38-45 dim | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-14 dim | 38-45 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 7-10 bold | 12-45 bold | 99-99 dim
+ 7: 1-1 cyan+bold | 7-7 green | 9-10 dim | 99-99 dim
+ 8: 1-1 cyan+bold | 7-10 bold | 12-52 dim | 99-99 dim
+ 9: 1-1 cyan+rev+bold | 2-6 rev | 7-7 green+rev | 8-8 rev | 9-10 rev+dim | 99-99 dim
+10: 1-1 cyan+bold | 9-10 bold | 48-71 yellow | 99-99 dim
+11: 1-1 cyan+bold | 9-9 green | 99-99 dim
+12: 1-1 cyan+bold | 7-10 bold | 38-47 rev+bold | 99-99 dim
+13: 1-1 cyan+bold | 7-7 yellow | 99-99 dim
+14: 1-1 cyan+bold | 9-11 bold | 38-38 dim | 99-99 dim
+15: 1-1 cyan+bold | 9-9 green | 11-21 dim | 38-38 dim | 99-99 dim
+16: 1-1 cyan+bold | 3-3 green | 5-14 dim | 37-38 dim | 99-99 dim
+17: 1-1 cyan+bold | 5-8 bold | 35-36 magenta | 37-38 dim | 99-99 dim
+18: 38-99 dim
+19: 1-1 bold | 2-9 dim | 12-16 bold | 17-23 dim | 26-28 bold | 29-34 dim | 37-41 bold | 42-47 dim | 50-52 bold | 53-59 dim | 85-98 green

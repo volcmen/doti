@@ -1,0 +1,65 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&scene(), 120, 30)"
+---
+ doti  ~/dotfiles                                                         ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────────────╮╭ Diff · .config/kitty/kitty.conf · system changed ──────────────────────╮
+│  ✓ .bashrc                                 ││--- system                                                              │
+│  ▾ .config                               ≠2││+++ repo                                                                │
+│    ▾ git                                   ││@@ -1,8 +1,9 @@                                                         │
+│      ✓ config                              ││   1   1   font_family JetBrains Mono                                   │
+│    ▾ git-cliff                             ││   2     - font_size 13                                                 │
+│      ✓ cliff.toml                          ││       2 + font_size 11                                                 │
+│    ▾ kitty                               ≠1││       3 + background #101010                                           │
+│      ≠ kitty.conf                    system││   3   4   foreground #d0d0d0                                           │
+│      ▾ themes                              ││   4   5   cursor_blink_interval 0.5                                    │
+│        ✓ dark.conf                         ││   5     - scrollback_lines 10000                                       │
+│    ▾ nvim                                ≠1││       6 + scrollback_lines 5000                                        │
+│      ≠ init.lua                        repo││   6   7   enable_audio_bell no                                         │
+│      ▾ lua                                 ││   7   8   window_padding_width 8                                       │
+│        ✓ plugins.lua                       ││   8   9   confirm_os_window_close 0                                    │
+│  ✓ .gitconfig                              ││                                                                        │
+│  ▾ .ssh                                  !1││                                                                        │
+│    ! config                         blocked││                                                                        │
+│  ✗ .zshrc                           missing││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+╰────────────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────╯
+ enter actions  1/2 tab  space mark  / filter  c changed  a apply  p pull  d untrack  e edit  u undo  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 74-76 green | 79-81 yellow | 84-86 red | 89-91 magenta | 95-105 bold | 107-119 dim
+ 1: 1-9 bold | 46-47 dim | 48-51 bold+dim | 52-81 dim | 82-95 yellow+dim | 96-119 dim
+ 2: 1-1 cyan+bold | 3-3 green | 5-11 dim | 46-46 dim | 47-56 bold+dim | 119-119 dim
+ 3: 1-1 cyan+bold | 5-11 bold | 43-44 yellow | 46-46 dim | 47-54 bold+dim | 119-119 dim
+ 4: 1-1 cyan+bold | 7-9 bold | 46-46 dim | 47-61 cyan | 119-119 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-14 dim | 46-55 dim | 119-119 dim
+ 6: 1-1 cyan+bold | 7-15 bold | 46-55 dim | 56-69 red | 119-119 dim
+ 7: 1-1 cyan+bold | 7-7 green | 9-18 dim | 46-55 dim | 56-69 green | 119-119 dim
+ 8: 1-1 cyan+bold | 7-11 bold | 43-44 yellow | 46-55 dim | 56-75 green | 119-119 dim
+ 9: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-38 rev | 39-44 yellow+rev+dim | 46-55 dim | 119-119 dim
+10: 1-1 cyan+bold | 9-14 bold | 46-55 dim | 119-119 dim
+11: 1-1 cyan+bold | 9-9 green | 11-19 dim | 46-55 dim | 56-79 red | 119-119 dim
+12: 1-1 cyan+bold | 7-10 bold | 43-44 yellow | 46-55 dim | 56-78 green | 119-119 dim
+13: 1-1 cyan+bold | 7-7 yellow | 41-44 yellow+dim | 46-55 dim | 119-119 dim
+14: 1-1 cyan+bold | 9-11 bold | 46-55 dim | 119-119 dim
+15: 1-1 cyan+bold | 9-9 green | 11-21 dim | 46-55 dim | 119-119 dim
+16: 1-1 cyan+bold | 3-3 green | 5-14 dim | 46-46 dim | 119-119 dim
+17: 1-1 cyan+bold | 5-8 bold | 43-44 magenta | 46-46 dim | 119-119 dim
+18: 1-1 cyan+bold | 5-5 magenta | 38-44 magenta+dim | 46-46 dim | 119-119 dim
+19: 1-1 cyan+bold | 3-3 red | 38-44 red+dim | 46-46 dim | 119-119 dim
+20: 46-46 dim | 119-119 dim
+21: 46-46 dim | 119-119 dim
+22: 46-46 dim | 119-119 dim
+23: 46-46 dim | 119-119 dim
+24: 46-46 dim | 119-119 dim
+25: 46-46 dim | 119-119 dim
+26: 46-46 dim | 119-119 dim
+27: 46-46 dim | 119-119 dim
+28: 46-119 dim
+29: 1-5 bold | 6-13 dim | 16-18 bold | 19-22 dim | 25-29 bold | 30-34 dim | 37-37 bold | 38-44 dim | 47-47 bold | 48-55 dim | 58-58 bold | 59-64 dim | 67-67 bold | 68-72 dim | 75-75 bold | 76-83 dim | 86-86 bold | 87-91 dim | 94-94 bold | 95-99 dim | 102-102 bold | 103-107 dim | 110-110 bold | 111-115 dim

@@ -1,0 +1,33 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "format!(\"{}\\n=====\\n{}\", dump(&h, 39, 12), dump(&h, 60, 9))"
+---
+
+
+
+
+
+          terminal too small
+        need 40x10, have 39x12
+
+
+
+
+
+-- styles --
+ 5: 10-27 bold
+ 6: 8-29 dim
+
+=====
+
+
+
+
+                     terminal too small
+                    need 40x10, have 60x9
+
+
+
+-- styles --
+ 4: 21-38 bold
+ 5: 20-40 dim

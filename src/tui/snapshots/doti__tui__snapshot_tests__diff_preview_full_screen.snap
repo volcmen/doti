@@ -1,0 +1,53 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 100, 24)"
+---
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Diff · .config/kitty/kitty.conf · system changed ────────────────────────────────────────────────╮
+│--- system                                                                                        │
+│+++ repo                                                                                          │
+│@@ -1,8 +1,9 @@                                                                                   │
+│   1   1   font_family JetBrains Mono                                                             │
+│   2     - font_size 13                                                                           │
+│       2 + font_size 11                                                                           │
+│       3 + background #101010                                                                     │
+│   3   4   foreground #d0d0d0                                                                     │
+│   4   5   cursor_blink_interval 0.5                                                              │
+│   5     - scrollback_lines 10000                                                                 │
+│       6 + scrollback_lines 5000                                                                  │
+│   6   7   enable_audio_bell no                                                                   │
+│   7   8   window_padding_width 8                                                                 │
+│   8   9   confirm_os_window_close 0                                                              │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────── z or Esc: back ╯
+ space mark  / filter  a apply  p pull  d untrack  J/K scroll  H/L pan  z back  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 0-1 dim | 2-5 bold+dim | 6-35 dim | 36-49 yellow+dim | 50-99 dim
+ 2: 0-0 dim | 1-10 bold+dim | 99-99 dim
+ 3: 0-0 dim | 1-8 bold+dim | 99-99 dim
+ 4: 0-0 dim | 1-15 cyan | 99-99 dim
+ 5: 0-9 dim | 99-99 dim
+ 6: 0-9 dim | 10-23 red | 99-99 dim
+ 7: 0-9 dim | 10-23 green | 99-99 dim
+ 8: 0-9 dim | 10-29 green | 99-99 dim
+ 9: 0-9 dim | 99-99 dim
+10: 0-9 dim | 99-99 dim
+11: 0-9 dim | 10-33 red | 99-99 dim
+12: 0-9 dim | 10-32 green | 99-99 dim
+13: 0-9 dim | 99-99 dim
+14: 0-9 dim | 99-99 dim
+15: 0-9 dim | 99-99 dim
+16: 0-0 dim | 99-99 dim
+17: 0-0 dim | 99-99 dim
+18: 0-0 dim | 99-99 dim
+19: 0-0 dim | 99-99 dim
+20: 0-0 dim | 99-99 dim
+21: 0-0 dim | 99-99 dim
+22: 0-99 dim
+23: 1-5 bold | 6-10 dim | 13-13 bold | 14-20 dim | 23-23 bold | 24-29 dim | 32-32 bold | 33-37 dim | 40-40 bold | 41-48 dim | 51-53 bold | 54-60 dim | 63-65 bold | 66-69 dim | 72-72 bold | 73-77 dim | 80-80 bold | 81-85 dim | 88-88 bold | 89-93 dim

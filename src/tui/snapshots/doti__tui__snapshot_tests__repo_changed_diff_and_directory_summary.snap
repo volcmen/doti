@@ -1,0 +1,80 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "format!(\"{a}\\n=====\\n{b}\")"
+---
+ doti  ~/dotfiles                                                         ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────────────╮╭ Diff · .config/nvim/init.lua · repo changed ───────────────────────────╮
+│  ✓ .bashrc                                 █│--- system                                                              │
+│  ▾ .config                               ≠2█│+++ repo                                                                │
+│    ▾ git                                   █│@@ -1 +1,2 @@                                                           │
+│      ✓ config                              █│   1   1   vim.opt.number = true                                        │
+│    ▾ git-cliff                             █│       2 + vim.opt.relativenumber = true                                │
+│      ✓ cliff.toml                          █│                                                                        │
+│    ▾ kitty                               ≠1█│                                                                        │
+│      ≠ kitty.conf                    system█│                                                                        │
+│      ▾ themes                              █│                                                                        │
+│        ✓ dark.conf                         █│                                                                        │
+│    ▾ nvim                                ≠1█│                                                                        │
+│      ≠ init.lua                        repo││                                                                        │
+│      ▾ lua                                 ││                                                                        │
+│        ✓ plugins.lua                       ││                                                                        │
+╰────────────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────╯
+ enter actions  1/2 tab  space mark  / filter  c changed  a apply  p pull  d untrack  e edit  u undo  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 74-76 green | 79-81 yellow | 84-86 red | 89-91 magenta | 95-105 bold | 107-119 dim
+ 1: 1-9 bold | 46-47 dim | 48-51 bold+dim | 52-78 dim | 79-90 yellow+dim | 91-119 dim
+ 2: 1-1 cyan+bold | 3-3 green | 5-11 dim | 46-46 dim | 47-56 bold+dim | 119-119 dim
+ 3: 1-1 cyan+bold | 5-11 bold | 43-44 yellow | 46-46 dim | 47-54 bold+dim | 119-119 dim
+ 4: 1-1 cyan+bold | 7-9 bold | 46-46 dim | 47-59 cyan | 119-119 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-14 dim | 46-55 dim | 119-119 dim
+ 6: 1-1 cyan+bold | 7-15 bold | 46-55 dim | 56-86 green | 119-119 dim
+ 7: 1-1 cyan+bold | 7-7 green | 9-18 dim | 46-46 dim | 119-119 dim
+ 8: 1-1 cyan+bold | 7-11 bold | 43-44 yellow | 46-46 dim | 119-119 dim
+ 9: 1-1 cyan+bold | 7-7 yellow | 39-44 yellow+dim | 46-46 dim | 119-119 dim
+10: 1-1 cyan+bold | 9-14 bold | 46-46 dim | 119-119 dim
+11: 1-1 cyan+bold | 9-9 green | 11-19 dim | 46-46 dim | 119-119 dim
+12: 1-1 cyan+bold | 7-10 bold | 43-44 yellow | 46-46 dim | 119-119 dim
+13: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-40 rev | 41-44 yellow+rev+dim | 45-46 dim | 119-119 dim
+14: 1-1 cyan+bold | 9-11 bold | 45-46 dim | 119-119 dim
+15: 1-1 cyan+bold | 9-9 green | 11-21 dim | 45-46 dim | 119-119 dim
+16: 46-119 dim
+17: 1-5 bold | 6-13 dim | 16-18 bold | 19-22 dim | 25-29 bold | 30-34 dim | 37-37 bold | 38-44 dim | 47-47 bold | 48-55 dim | 58-58 bold | 59-64 dim | 67-67 bold | 68-72 dim | 75-75 bold | 76-83 dim | 86-86 bold | 87-91 dim | 94-94 bold | 95-99 dim | 102-102 bold | 103-107 dim | 110-110 bold | 111-115 dim
+
+=====
+ doti  ~/dotfiles                                                         ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────────────╮╭ Directory · .config/nvim · 2 tracked files ────────────────────────────╮
+│  ✓ .bashrc                                 █│ 1 in sync                                                              │
+│  ▾ .config                               ≠2█│ 1 differ                                                               │
+│    ▾ git                                   █│                                                                        │
+│      ✓ config                              █│ a, p and d act on every file in this directory                         │
+│    ▾ git-cliff                             █│                                                                        │
+│      ✓ cliff.toml                          █│                                                                        │
+│    ▾ kitty                               ≠1█│                                                                        │
+│      ≠ kitty.conf                    system█│                                                                        │
+│      ▾ themes                              █│                                                                        │
+│        ✓ dark.conf                         █│                                                                        │
+│    ▾ nvim                                ≠1█│                                                                        │
+│      ≠ init.lua                        repo││                                                                        │
+│      ▾ lua                                 ││                                                                        │
+│        ✓ plugins.lua                       ││                                                                        │
+╰────────────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────╯
+ enter expand  1/2 tab  space mark  / filter  c changed  a apply  p pull  d untrack  e edit  u undo  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 74-76 green | 79-81 yellow | 84-86 red | 89-91 magenta | 95-105 bold | 107-119 dim
+ 1: 1-9 bold | 46-47 dim | 48-56 bold+dim | 57-119 dim
+ 2: 1-1 cyan+bold | 3-3 green | 5-11 dim | 46-46 dim | 119-119 dim
+ 3: 1-1 cyan+bold | 5-11 bold | 43-44 yellow | 46-46 dim | 47-55 yellow | 119-119 dim
+ 4: 1-1 cyan+bold | 7-9 bold | 46-46 dim | 119-119 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-14 dim | 46-93 dim | 119-119 dim
+ 6: 1-1 cyan+bold | 7-15 bold | 46-46 dim | 119-119 dim
+ 7: 1-1 cyan+bold | 7-7 green | 9-18 dim | 46-46 dim | 119-119 dim
+ 8: 1-1 cyan+bold | 7-11 bold | 43-44 yellow | 46-46 dim | 119-119 dim
+ 9: 1-1 cyan+bold | 7-7 yellow | 39-44 yellow+dim | 46-46 dim | 119-119 dim
+10: 1-1 cyan+bold | 9-14 bold | 46-46 dim | 119-119 dim
+11: 1-1 cyan+bold | 9-9 green | 11-19 dim | 46-46 dim | 119-119 dim
+12: 1-1 cyan+rev+bold | 2-6 rev | 7-10 rev+bold | 11-42 rev | 43-44 yellow+rev | 46-46 dim | 119-119 dim
+13: 1-1 cyan+bold | 7-7 yellow | 41-44 yellow+dim | 45-46 dim | 119-119 dim
+14: 1-1 cyan+bold | 9-11 bold | 45-46 dim | 119-119 dim
+15: 1-1 cyan+bold | 9-9 green | 11-21 dim | 45-46 dim | 119-119 dim
+16: 46-119 dim
+17: 1-5 bold | 6-12 dim | 15-17 bold | 18-21 dim | 24-28 bold | 29-33 dim | 36-36 bold | 37-43 dim | 46-46 bold | 47-54 dim | 57-57 bold | 58-63 dim | 66-66 bold | 67-71 dim | 74-74 bold | 75-82 dim | 85-85 bold | 86-90 dim | 93-93 bold | 94-98 dim | 101-101 bold | 102-106 dim | 109-109 bold | 110-114 dim

@@ -1,0 +1,65 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 120, 30)"
+---
+ doti  ~/dotfiles                                                         ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────── 2 marked ╮╭ Directory · .ssh · 1 tracked file ─────────────────────────────────────╮
+│  ✓ .bashrc                                 ││ 0 in sync                                                              │
+│  ▾ .config                               ≠2││ 1 blocked                                                              │
+│    ▾ git                                   ││                                                                        │
+│      ✓ config                              ││ a, p and d act on every file in this directory                         │
+│    ▾ git-cliff                             ││                                                                        │
+│      ✓ cliff.toml                          ││                                                                        │
+│    ▾ kitty                               ≠1││                                                                        │
+│      ≠ kitty.conf                    system││                                                                        │
+│      ▾ themes                              ││                                                                        │
+│●       ✓ dark.conf                         ││                                                                        │
+│    ▸ nvim                                ≠1││                                                                        │
+│  ✓ .gitconfig                              ││                                                                        │
+│  ▾ .ssh                                  !1││                                                                        │
+│    ! config                         blocked││                                                                        │
+│● ✗ .zshrc                           missing││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+╰────────────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────╯
+ enter expand  1/2 tab  space mark  / filter  c changed  a apply  p pull  d untrack  e edit  u undo  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 74-76 green | 79-81 yellow | 84-86 red | 89-91 magenta | 95-105 bold | 107-119 dim
+ 1: 1-9 bold | 35-44 cyan+bold | 46-47 dim | 48-56 bold+dim | 57-119 dim
+ 2: 1-1 cyan+bold | 3-3 green | 5-11 dim | 46-46 dim | 119-119 dim
+ 3: 1-1 cyan+bold | 5-11 bold | 43-44 yellow | 46-46 dim | 47-56 red+bold | 119-119 dim
+ 4: 1-1 cyan+bold | 7-9 bold | 46-46 dim | 119-119 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-14 dim | 46-93 dim | 119-119 dim
+ 6: 1-1 cyan+bold | 7-15 bold | 46-46 dim | 119-119 dim
+ 7: 1-1 cyan+bold | 7-7 green | 9-18 dim | 46-46 dim | 119-119 dim
+ 8: 1-1 cyan+bold | 7-11 bold | 43-44 yellow | 46-46 dim | 119-119 dim
+ 9: 1-1 cyan+bold | 7-7 yellow | 39-44 yellow+dim | 46-46 dim | 119-119 dim
+10: 1-1 cyan+bold | 9-14 bold | 46-46 dim | 119-119 dim
+11: 1-1 cyan+bold | 9-9 green | 11-19 dim | 46-46 dim | 119-119 dim
+12: 1-1 cyan+bold | 7-10 bold | 43-44 yellow | 46-46 dim | 119-119 dim
+13: 1-1 cyan+bold | 3-3 green | 5-14 dim | 46-46 dim | 119-119 dim
+14: 1-1 cyan+rev+bold | 2-4 rev | 5-8 rev+bold | 9-42 rev | 43-44 magenta+rev | 46-46 dim | 119-119 dim
+15: 1-1 cyan+bold | 5-5 magenta | 38-44 magenta+dim | 46-46 dim | 119-119 dim
+16: 1-1 cyan+bold | 3-3 red | 38-44 red+dim | 46-46 dim | 119-119 dim
+17: 46-46 dim | 119-119 dim
+18: 46-46 dim | 119-119 dim
+19: 46-46 dim | 119-119 dim
+20: 46-46 dim | 119-119 dim
+21: 46-46 dim | 119-119 dim
+22: 46-46 dim | 119-119 dim
+23: 46-46 dim | 119-119 dim
+24: 46-46 dim | 119-119 dim
+25: 46-46 dim | 119-119 dim
+26: 46-46 dim | 119-119 dim
+27: 46-46 dim | 119-119 dim
+28: 46-119 dim
+29: 1-5 bold | 6-12 dim | 15-17 bold | 18-21 dim | 24-28 bold | 29-33 dim | 36-36 bold | 37-43 dim | 46-46 bold | 47-54 dim | 57-57 bold | 58-63 dim | 66-66 bold | 67-71 dim | 74-74 bold | 75-82 dim | 85-85 bold | 86-90 dim | 93-93 bold | 94-98 dim | 101-101 bold | 102-106 dim | 109-109 bold | 110-114 dim

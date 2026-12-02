@@ -1,0 +1,41 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 100, 18)"
+---
+ doti  ~/dotfiles                                     ✓ 0  ≠ 0  ✗ 0  ! 0    1 Tracked  [2 Untracked]
+╭ Untracked ──────────── all entries ╮╭ Symlink · .vimrc ──────────────────────────────────────────╮
+│  + .profile                     2 B││ points to elsewhere                                        │
+│  ⇢ .vimrc                   symlink││                                                            │
+│  ▸ Documents                       ││ doti does not follow or add symlinks                       │
+│  + notes.md                     8 B││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+│                                    ││                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  1/2 tab  space mark  / filter  . all  a add  e edit  u undo  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 dim | 59-61 dim | 64-66 dim | 69-71 dim | 75-85 dim | 87-99 bold
+ 1: 1-11 bold | 24-36 cyan+bold | 38-39 dim | 40-46 bold+dim | 47-99 dim
+ 2: 1-1 cyan+bold | 3-3 cyan | 34-36 dim | 38-38 dim | 99-99 dim
+ 3: 1-1 cyan+rev+bold | 2-2 rev | 3-3 rev+dim | 4-4 rev | 5-10 rev+dim | 11-29 rev | 30-36 rev+dim | 38-38 dim | 99-99 dim
+ 4: 1-1 cyan+bold | 5-13 bold | 38-75 dim | 99-99 dim
+ 5: 1-1 cyan+bold | 3-3 cyan | 34-36 dim | 38-38 dim | 99-99 dim
+ 6: 38-38 dim | 99-99 dim
+ 7: 38-38 dim | 99-99 dim
+ 8: 38-38 dim | 99-99 dim
+ 9: 38-38 dim | 99-99 dim
+10: 38-38 dim | 99-99 dim
+11: 38-38 dim | 99-99 dim
+12: 38-38 dim | 99-99 dim
+13: 38-38 dim | 99-99 dim
+14: 38-38 dim | 99-99 dim
+15: 38-38 dim | 99-99 dim
+16: 38-99 dim
+17: 1-5 bold | 6-13 dim | 16-18 bold | 19-22 dim | 25-29 bold | 30-34 dim | 37-37 bold | 38-44 dim | 47-47 bold | 48-51 dim | 54-54 bold | 55-58 dim | 61-61 bold | 62-66 dim | 69-69 bold | 70-74 dim | 77-77 bold | 78-82 dim | 85-85 bold | 86-90 dim

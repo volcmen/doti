@@ -1,0 +1,24 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&scene(), 40, 10)"
+---
+ doti  …files  [1 Tracked]  2 Untracked
+╭ Tracked ─────────────────────────────╮
+│    ▾ kitty                         ≠1│
+│      ≠ kitty.conf              system█
+╰──────────────────────────────────────╯
+╭ Diff · …/kitty.conf · system changed ╮
+│--- system                            █
+│+++ repo                              │
+╰──────────────────────────────────────╯
+ a apply  p pull  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 15-25 bold | 27-39 dim
+ 1: 1-9 bold
+ 2: 1-1 cyan+bold | 7-11 bold | 37-38 yellow | 39-39 dim
+ 3: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-32 rev | 33-38 yellow+rev+dim
+ 5: 0-1 dim | 2-5 bold+dim | 6-23 dim | 24-37 yellow+dim | 38-39 dim
+ 6: 0-0 dim | 1-10 bold+dim | 39-39 dim
+ 7: 0-0 dim | 1-8 bold+dim | 39-39 dim
+ 8: 0-39 dim
+ 9: 1-1 bold | 2-7 dim | 10-10 bold | 11-15 dim | 18-18 bold | 19-23 dim | 26-26 bold | 27-31 dim

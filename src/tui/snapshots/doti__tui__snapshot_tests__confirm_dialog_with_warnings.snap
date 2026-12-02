@@ -1,0 +1,65 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 120, 30)"
+---
+ doti  ~/dotfiles                                                         ✓ 0  ≠ 3  ✗ 1  ! 0   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────── 4 marked ╮╭ Directory · .aws · 1 tracked file ─────────────────────────────────────╮
+│  ▾ .aws                                  ≠1││ 0 in sync                                                              │
+│●   ≠ credentials                       both││ 1 differ                                                               │
+│● ≠ .bashrc                             repo││                                                                        │
+│  ▾ .config                               ≠1││ a, p and d act on every file in this directory                         │
+│    ▾ git                                 ≠1││                                                                        │
+│●     ≠ config                        system││                                                                        │
+│● ✗ .zshrc          ╭ Pull · system → repo ──────────────────────────────────────────────────────╮                    │
+│                    │ 3 files · 3 overwritten · 3 warnings · 1 skipped                           │                    │
+│                    │ Backup first (undo with u): ~/.local/state/doti/backups                    │                    │
+│                    │                                                                            │                    │
+│                    │ ← .aws/credentials    overwrites                                           │                    │
+│                    │ ← .bashrc             overwrites                                           │                    │
+│                    │ ← .config/git/config  overwrites                                           │                    │
+│                    │                                                                            │                    │
+│                    │ ! .aws/credentials    the repo file has edits that would be lost           │                    │
+│                    │ ! .aws/credentials    possible secret (aws-access-key-id), line 2          │                    │
+│                    │ ! .bashrc             the repo file has edits that would be lost           │                    │
+│                    │ · .zshrc              skipped: no system file                              │                    │
+│                    │                                                                            │                    │
+│                    │                          [ Cancel ]   [ Confirm ]                          │                    │
+│                    ╰────────────────────────────────────────────────────────────────────────────╯                    │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+╰────────────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────╯
+ y confirm  n/esc cancel  tab focus  enter press  j/k scroll
+-- styles --
+ 0: 0-4 cyan+bold | 74-76 dim | 79-81 yellow | 84-86 red | 89-91 dim | 95-105 bold | 107-119 dim
+ 1: 1-9 bold | 35-44 cyan+bold | 46-47 dim | 48-56 bold+dim | 57-119 dim
+ 2: 1-1 cyan+rev+bold | 2-4 rev | 5-8 rev+bold | 9-42 rev | 43-44 yellow+rev | 46-46 dim | 119-119 dim
+ 3: 1-1 cyan+bold | 5-5 yellow | 41-44 yellow+dim | 46-46 dim | 47-55 yellow | 119-119 dim
+ 4: 1-1 cyan+bold | 3-3 yellow | 41-44 yellow+dim | 46-46 dim | 119-119 dim
+ 5: 1-1 cyan+bold | 5-11 bold | 43-44 yellow | 46-93 dim | 119-119 dim
+ 6: 1-1 cyan+bold | 7-9 bold | 43-44 yellow | 46-46 dim | 119-119 dim
+ 7: 1-1 cyan+bold | 7-7 yellow | 39-44 yellow+dim | 46-46 dim | 119-119 dim
+ 8: 1-1 cyan+bold | 3-3 red | 22-43 bold | 119-119 dim
+ 9: 119-119 dim
+10: 22-77 dim | 119-119 dim
+11: 119-119 dim
+12: 45-54 yellow | 119-119 dim
+13: 45-54 yellow | 119-119 dim
+14: 45-54 yellow | 119-119 dim
+15: 119-119 dim
+16: 23-23 yellow | 45-86 yellow | 119-119 dim
+17: 23-23 yellow | 45-87 yellow | 119-119 dim
+18: 23-23 yellow | 45-86 yellow | 119-119 dim
+19: 23-23 dim | 25-42 dim | 45-67 dim | 119-119 dim
+20: 119-119 dim
+21: 48-57 rev+bold | 119-119 dim
+22: 119-119 dim
+23: 46-46 dim | 119-119 dim
+24: 46-46 dim | 119-119 dim
+25: 46-46 dim | 119-119 dim
+26: 46-46 dim | 119-119 dim
+27: 46-46 dim | 119-119 dim
+28: 46-119 dim
+29: 1-1 bold | 2-9 dim | 12-16 bold | 17-23 dim | 26-28 bold | 29-34 dim | 37-41 bold | 42-47 dim | 50-52 bold | 53-59 dim

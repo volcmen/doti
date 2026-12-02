@@ -1,0 +1,94 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "format!(\"{a}\\n=====\\n{b}\\n=====\\n{c}\\n=====\\n{d}\")"
+---
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Diff · .config/kitty/kitty.conf · system changed ──────────╮
+│    ▾ git                           ││--- system                                                  █
+│      ✓ config                      █│+++ repo                                                    █
+│    ▾ git-cliff                     █│@@ -1,8 +1,9 @@                                             █
+│      ✓ cliff.toml                  ││   1   1   font_family JetBrains Mono                       │
+│    ▾ kitty                       ≠1││   2     - font_size 13                                     │
+│      ≠ kitty.conf            system││       2 + font_size 11                                     │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  space mark  / filter  a apply  p pull  d untrack  ? help  q quit        ⠋ planning…
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-43 bold+dim | 44-73 dim | 74-87 yellow+dim | 88-99 dim
+ 2: 1-1 cyan+bold | 7-9 bold | 37-38 dim | 39-48 bold+dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-7 green | 9-14 dim | 38-38 dim | 39-46 bold+dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-15 bold | 38-38 dim | 39-53 cyan | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-18 dim | 37-47 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 7-11 bold | 35-36 yellow | 37-47 dim | 48-61 red | 99-99 dim
+ 7: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-30 rev | 31-36 yellow+rev+dim | 37-47 dim | 48-61 green | 99-99 dim
+ 8: 38-99 dim
+ 9: 1-5 bold | 6-13 dim | 16-20 bold | 21-25 dim | 28-28 bold | 29-35 dim | 38-38 bold | 39-44 dim | 47-47 bold | 48-52 dim | 55-55 bold | 56-63 dim | 66-66 bold | 67-71 dim | 74-74 bold | 75-79 dim | 88-98 cyan
+
+=====
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Diff · .config/kitty/kitty.conf · system changed ──────────╮
+│    ▾ git                           ││--- system                                                  █
+│      ✓ config                      █│+++ repo                                                    █
+│    ▾ git-cliff                     █│@@ -1,8 +1,9 @@                                             █
+│      ✓ cliff.toml                  ││   1   1   font_family JetBrains Mono                       │
+│    ▾ kitty                       ≠1││   2     - font_size 13                                     │
+│      ≠ kitty.conf            system││       2 + font_size 11                                     │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  space mark  / filter  a apply  p pull  d untrack  ? help  q quit    Applied 3 files
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-43 bold+dim | 44-73 dim | 74-87 yellow+dim | 88-99 dim
+ 2: 1-1 cyan+bold | 7-9 bold | 37-38 dim | 39-48 bold+dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-7 green | 9-14 dim | 38-38 dim | 39-46 bold+dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-15 bold | 38-38 dim | 39-53 cyan | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-18 dim | 37-47 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 7-11 bold | 35-36 yellow | 37-47 dim | 48-61 red | 99-99 dim
+ 7: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-30 rev | 31-36 yellow+rev+dim | 37-47 dim | 48-61 green | 99-99 dim
+ 8: 38-99 dim
+ 9: 1-5 bold | 6-13 dim | 16-20 bold | 21-25 dim | 28-28 bold | 29-35 dim | 38-38 bold | 39-44 dim | 47-47 bold | 48-52 dim | 55-55 bold | 56-63 dim | 66-66 bold | 67-71 dim | 74-74 bold | 75-79 dim | 84-98 green
+
+=====
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Diff · .config/kitty/kitty.conf · system changed ──────────╮
+│    ▾ git                           ││--- system                                                  █
+│      ✓ config                      █│+++ repo                                                    █
+│    ▾ git-cliff                     █│@@ -1,8 +1,9 @@                                             █
+│      ✓ cliff.toml                  ││   1   1   font_family JetBrains Mono                       │
+│    ▾ kitty                       ≠1││   2     - font_size 13                                     │
+│      ≠ kitty.conf            system││       2 + font_size 11                                     │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  a apply  p pull  d untrack  ? help  q quit     1 failed: .bashrc: permission denied
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-43 bold+dim | 44-73 dim | 74-87 yellow+dim | 88-99 dim
+ 2: 1-1 cyan+bold | 7-9 bold | 37-38 dim | 39-48 bold+dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-7 green | 9-14 dim | 38-38 dim | 39-46 bold+dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-15 bold | 38-38 dim | 39-53 cyan | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-18 dim | 37-47 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 7-11 bold | 35-36 yellow | 37-47 dim | 48-61 red | 99-99 dim
+ 7: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-30 rev | 31-36 yellow+rev+dim | 37-47 dim | 48-61 green | 99-99 dim
+ 8: 38-99 dim
+ 9: 1-5 bold | 6-13 dim | 16-16 bold | 17-22 dim | 25-25 bold | 26-30 dim | 33-33 bold | 34-41 dim | 44-44 bold | 45-49 dim | 52-52 bold | 53-57 dim | 63-98 red+bold
+
+=====
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Diff · .config/kitty/kitty.conf · system changed ──────────╮
+│    ▾ git                           ││--- system                                                  █
+│      ✓ config                      █│+++ repo                                                    █
+│    ▾ git-cliff                     █│@@ -1,8 +1,9 @@                                             █
+│      ✓ cliff.toml                  ││   1   1   font_family JetBrains Mono                       │
+│    ▾ kitty                       ≠1││   2     - font_size 13                                     │
+│      ≠ kitty.conf            system││       2 + font_size 11                                     │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  space mark  / filter  a apply  p pull  d untrack  ? help  q quit       ⠋ finishing…
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-43 bold+dim | 44-73 dim | 74-87 yellow+dim | 88-99 dim
+ 2: 1-1 cyan+bold | 7-9 bold | 37-38 dim | 39-48 bold+dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-7 green | 9-14 dim | 38-38 dim | 39-46 bold+dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-15 bold | 38-38 dim | 39-53 cyan | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-18 dim | 37-47 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 7-11 bold | 35-36 yellow | 37-47 dim | 48-61 red | 99-99 dim
+ 7: 1-1 cyan+rev+bold | 2-6 rev | 7-7 yellow+rev | 8-30 rev | 31-36 yellow+rev+dim | 37-47 dim | 48-61 green | 99-99 dim
+ 8: 38-99 dim
+ 9: 1-5 bold | 6-13 dim | 16-20 bold | 21-25 dim | 28-28 bold | 29-35 dim | 38-38 bold | 39-44 dim | 47-47 bold | 48-52 dim | 55-55 bold | 56-63 dim | 66-66 bold | 67-71 dim | 74-74 bold | 75-79 dim | 87-98 yellow

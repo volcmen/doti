@@ -1,0 +1,72 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "format!(\"{a}\\n=====\\n{b}\")"
+---
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Blocked · .ssh/config ─────────────────────────────────────╮
+│      ✓ cliff.toml                  ││ system path is a symlink to ../elsewhere                   │
+│    ▾ kitty                       ≠1││                                                            │
+│      ≠ kitty.conf            system││ doti never writes through symlinks.                        │
+│      ▾ themes                      █│ Replace the link with a regular file to manage it here,    │
+│        ✓ dark.conf                 █│ or untrack this entry (d).                                 │
+│    ▾ nvim                        ≠1█│                                                            │
+│      ≠ init.lua                repo█│                                                            │
+│      ▾ lua                         █│                                                            │
+│        ✓ plugins.lua               █│                                                            │
+│  ✓ .gitconfig                      █│                                                            │
+│  ▾ .ssh                          !1█│                                                            │
+│    ! config                 blocked││                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  1/2 tab  space mark  / filter  a apply  p pull  d untrack  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-46 bold+dim | 47-99 dim
+ 2: 1-1 cyan+bold | 7-7 green | 9-18 dim | 37-38 dim | 39-79 red+bold | 99-99 dim
+ 3: 1-1 cyan+bold | 7-11 bold | 35-36 yellow | 37-38 dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-7 yellow | 31-36 yellow+dim | 37-38 dim | 99-99 dim
+ 5: 1-1 cyan+bold | 9-14 bold | 38-38 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 9-9 green | 11-19 dim | 38-38 dim | 99-99 dim
+ 7: 1-1 cyan+bold | 7-10 bold | 35-36 yellow | 38-38 dim | 99-99 dim
+ 8: 1-1 cyan+bold | 7-7 yellow | 33-36 yellow+dim | 38-38 dim | 99-99 dim
+ 9: 1-1 cyan+bold | 9-11 bold | 38-38 dim | 99-99 dim
+10: 1-1 cyan+bold | 9-9 green | 11-21 dim | 38-38 dim | 99-99 dim
+11: 1-1 cyan+bold | 3-3 green | 5-14 dim | 38-38 dim | 99-99 dim
+12: 1-1 cyan+bold | 5-8 bold | 35-36 magenta | 38-38 dim | 99-99 dim
+13: 1-1 cyan+rev+bold | 2-4 rev | 5-5 magenta+rev | 6-29 rev | 30-36 magenta+rev+dim | 37-38 dim | 99-99 dim
+14: 38-99 dim
+15: 1-5 bold | 6-13 dim | 16-18 bold | 19-22 dim | 25-29 bold | 30-34 dim | 37-37 bold | 38-44 dim | 47-47 bold | 48-53 dim | 56-56 bold | 57-61 dim | 64-64 bold | 65-72 dim | 75-75 bold | 76-80 dim | 83-83 bold | 84-88 dim
+
+=====
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Repo file · .zshrc · not on the system yet, 14 B ──────────╮
+│    ▾ kitty                       ≠1││   1 │ setopt autocd                                        │
+│      ≠ kitty.conf            system││                                                            │
+│      ▾ themes                      ││                                                            │
+│        ✓ dark.conf                 ││                                                            │
+│    ▾ nvim                        ≠1█│                                                            │
+│      ≠ init.lua                repo█│                                                            │
+│      ▾ lua                         █│                                                            │
+│        ✓ plugins.lua               █│                                                            │
+│  ✓ .gitconfig                      █│                                                            │
+│  ▾ .ssh                          !1█│                                                            │
+│    ! config                 blocked█│                                                            │
+│  ✗ .zshrc                   missing█│                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ enter actions  1/2 tab  space mark  / filter  a apply  p pull  d untrack  ? help  q quit
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-48 bold+dim | 49-99 dim
+ 2: 1-1 cyan+bold | 7-11 bold | 35-36 yellow | 37-45 dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-7 yellow | 31-36 yellow+dim | 37-38 dim | 99-99 dim
+ 4: 1-1 cyan+bold | 9-14 bold | 37-38 dim | 99-99 dim
+ 5: 1-1 cyan+bold | 9-9 green | 11-19 dim | 37-38 dim | 99-99 dim
+ 6: 1-1 cyan+bold | 7-10 bold | 35-36 yellow | 38-38 dim | 99-99 dim
+ 7: 1-1 cyan+bold | 7-7 yellow | 33-36 yellow+dim | 38-38 dim | 99-99 dim
+ 8: 1-1 cyan+bold | 9-11 bold | 38-38 dim | 99-99 dim
+ 9: 1-1 cyan+bold | 9-9 green | 11-21 dim | 38-38 dim | 99-99 dim
+10: 1-1 cyan+bold | 3-3 green | 5-14 dim | 38-38 dim | 99-99 dim
+11: 1-1 cyan+bold | 5-8 bold | 35-36 magenta | 38-38 dim | 99-99 dim
+12: 1-1 cyan+bold | 5-5 magenta | 30-36 magenta+dim | 38-38 dim | 99-99 dim
+13: 1-1 cyan+rev+bold | 2-2 rev | 3-3 red+rev | 4-29 rev | 30-36 red+rev+dim | 38-38 dim | 99-99 dim
+14: 38-99 dim
+15: 1-5 bold | 6-13 dim | 16-18 bold | 19-22 dim | 25-29 bold | 30-34 dim | 37-37 bold | 38-44 dim | 47-47 bold | 48-53 dim | 56-56 bold | 57-61 dim | 64-64 bold | 65-72 dim | 75-75 bold | 76-80 dim | 83-83 bold | 84-88 dim

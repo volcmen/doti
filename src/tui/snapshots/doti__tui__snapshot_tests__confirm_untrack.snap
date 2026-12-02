@@ -1,0 +1,45 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 100, 20)"
+---
+ doti  ~/dotfiles                                     ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────╮╭ Repo file · .zshrc · not on the system yet, 14 B ──────────╮
+│    ▾ git                           ││   1 │ setopt autocd                                        │
+│      ✓ config                      ││                                                            │
+│    ▾ git-cliff                     █│                                                            │
+│      ✓ cl╭ Untrack · remove from repo ────────────────────────────────────────────────╮          │
+│    ▾ kitt│ 1 file · removed from the repo, system copies stay · 1 warning             │          │
+│      ≠ ki│ Backup first (undo with u): ~/.local/state/doti/backups                    │          │
+│      ▾ th│                                                                            │          │
+│        ✓ │ − .zshrc    removes from repo                                              │          │
+│    ▾ nvim│                                                                            │          │
+│      ≠ in│ ! .zshrc    the system file is missing: this is the only copy              │          │
+│      ▾ lu│                                                                            │          │
+│        ✓ │                          [ Cancel ]   [ Confirm ]                          │          │
+│  ✓ .gitco╰────────────────────────────────────────────────────────────────────────────╯          │
+│  ▾ .ssh                          !1█│                                                            │
+│    ! config                 blocked█│                                                            │
+│  ✗ .zshrc                   missing█│                                                            │
+╰────────────────────────────────────╯╰────────────────────────────────────────────────────────────╯
+ y confirm  n/esc cancel  tab focus  enter press  j/k scroll
+-- styles --
+ 0: 0-4 cyan+bold | 54-56 green | 59-61 yellow | 64-66 red | 69-71 magenta | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 38-39 dim | 40-48 bold+dim | 49-99 dim
+ 2: 1-1 cyan+bold | 7-9 bold | 37-45 dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-7 green | 9-14 dim | 37-38 dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-15 bold | 38-38 dim | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 green | 9-10 dim | 12-39 bold | 99-99 dim
+ 6: 1-1 cyan+bold | 7-10 bold | 99-99 dim
+ 7: 1-1 cyan+bold | 7-7 yellow | 12-67 dim | 99-99 dim
+ 8: 1-1 cyan+bold | 9-10 bold | 99-99 dim
+ 9: 1-1 cyan+bold | 9-9 green | 13-13 red | 25-41 red+bold | 99-99 dim
+10: 1-1 cyan+bold | 7-10 bold | 99-99 dim
+11: 1-1 cyan+bold | 7-7 yellow | 13-13 yellow | 25-73 yellow | 99-99 dim
+12: 1-1 cyan+bold | 9-10 bold | 99-99 dim
+13: 1-1 cyan+bold | 9-9 green | 38-47 rev+bold | 99-99 dim
+14: 1-1 cyan+bold | 3-3 green | 5-10 dim | 99-99 dim
+15: 1-1 cyan+bold | 5-8 bold | 35-36 magenta | 38-38 dim | 99-99 dim
+16: 1-1 cyan+bold | 5-5 magenta | 30-36 magenta+dim | 38-38 dim | 99-99 dim
+17: 1-1 cyan+rev+bold | 2-2 rev | 3-3 red+rev | 4-29 rev | 30-36 red+rev+dim | 38-38 dim | 99-99 dim
+18: 38-99 dim
+19: 1-1 bold | 2-9 dim | 12-16 bold | 17-23 dim | 26-28 bold | 29-34 dim | 37-41 bold | 42-47 dim | 50-52 bold | 53-59 dim

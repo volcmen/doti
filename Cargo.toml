@@ -1,20 +1,46 @@
 [package]
 name = "doti"
-version = "0.1.0"
+version = "0.2.0"
+rust-version = "1.88"
 edition = "2024"
-description = "A fast, interactive TUI dotfiles manager with copy-based sync and secret scanning"
+description = "A calm TUI and CLI for copy-based dotfiles: confirmations, backups, undo and secret scanning"
 license = "MIT"
 repository = "https://github.com/volcmen/doti"
-homepage = "https://github.com/volcmen/doti"
 keywords = ["dotfiles", "tui", "config", "sync"]
 categories = ["command-line-utilities"]
 readme = "README.md"
-exclude = ["assets/", ".github/", ".env"]
+exclude = ["assets/", "demo/", ".github/", ".env", ".venv/"]
 
 [dependencies]
 ratatui = "0.30"
 crossterm = "0.29"
 walkdir = "2"
 anyhow = "1"
-similar = "2"
-toml = "0.8"
+similar = "3"
+toml = "1"
+serde = { version = "1.0.229", features = ["derive"] }
+regex = "1.13.2"
+globset = "0.4.22"
+blake3 = "1.8.9"
+tempfile = "3.27.0"
+unicode-width = "0.2.3"
+libc = "0.2.191"
+clap = { version = "4.6.10", features = ["derive"] }
+clap_complete = "4.6.12"
+signal-hook = "0.3.18"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+[dev-dependencies]
+assert_cmd = "2.2.2"
+insta = "1"
+predicates = "3.1.4"

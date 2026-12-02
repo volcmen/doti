@@ -1,0 +1,53 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 120, 24)"
+---
+ doti  ~/dotfiles                                                         ✓ 6  ≠ 2  ✗ 1  ! 1   [1 Tracked]  2 Untracked
+╭ Tracked ───────────────────────────── /git ╮╭ Preview · .gitconfig · in sync, 44 B ──────────────────────────────────╮
+│  ▾ .config                                 ││   1 │ [user]                                                           │
+│    ▾ git                                   ││   2 │     name = Ada                                                   │
+│      ✓ config                              ││   3 │     email = ada@example.org                                      │
+│    ▾ git-cliff                             ││                                                                        │
+│      ✓ cliff.toml                          ││                                                                        │
+│  ✓ .gitconfig                              ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+│                                            ││                                                                        │
+╰────────────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────────╯
+ /git▏  enter keep  esc clear
+-- styles --
+ 0: 0-4 cyan+bold | 74-76 green | 79-81 yellow | 84-86 red | 89-91 magenta | 95-105 bold | 107-119 dim
+ 1: 1-9 bold | 39-44 cyan+bold | 46-47 dim | 48-54 bold+dim | 55-119 dim
+ 2: 1-1 cyan+bold | 5-11 bold | 46-53 dim | 119-119 dim
+ 3: 1-1 cyan+bold | 7-9 bold | 46-53 dim | 119-119 dim
+ 4: 1-1 cyan+bold | 7-7 green | 9-14 dim | 46-53 dim | 119-119 dim
+ 5: 1-1 cyan+bold | 7-15 bold | 46-46 dim | 119-119 dim
+ 6: 1-1 cyan+bold | 7-7 green | 9-18 dim | 46-46 dim | 119-119 dim
+ 7: 1-1 cyan+rev+bold | 2-2 rev | 3-3 green+rev | 4-4 rev | 5-14 rev+dim | 15-44 rev | 46-46 dim | 119-119 dim
+ 8: 46-46 dim | 119-119 dim
+ 9: 46-46 dim | 119-119 dim
+10: 46-46 dim | 119-119 dim
+11: 46-46 dim | 119-119 dim
+12: 46-46 dim | 119-119 dim
+13: 46-46 dim | 119-119 dim
+14: 46-46 dim | 119-119 dim
+15: 46-46 dim | 119-119 dim
+16: 46-46 dim | 119-119 dim
+17: 46-46 dim | 119-119 dim
+18: 46-46 dim | 119-119 dim
+19: 46-46 dim | 119-119 dim
+20: 46-46 dim | 119-119 dim
+21: 46-46 dim | 119-119 dim
+22: 46-119 dim
+23: 1-5 cyan+bold | 8-12 bold | 13-17 dim | 20-22 bold | 23-28 dim

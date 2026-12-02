@@ -1,0 +1,45 @@
+---
+source: src/tui/snapshot_tests.rs
+expression: "dump(&h, 100, 20)"
+---
+ doti  ~/dotfiles                                    ✓ 0  ≠ 14  ✗ 0  ! 0   [1 Tracked]  2 Untracked
+╭ Tracked ─╭ Apply · repo → system ─────────────────────────────────────────────────────╮──────────╮
+│  ▾ .confi│ 14 files · 14 overwritten · 14 warnings                                    │          │
+│    ▾ app │ Backup first (undo with u): ~/.local/state/doti/backups                    █          │
+│      ≠ f0│                                                                            █          │
+│      ≠ f0│ → .config/app/f02  overwrites                                              █          │
+│      ≠ f0│ → .config/app/f03  overwrites                                              █          │
+│      ≠ f0│ → .config/app/f04  overwrites                                              █          │
+│      ≠ f0│ → .config/app/f05  overwrites                                              █          │
+│      ≠ f0│ → .config/app/f06  overwrites                                              │          │
+│      ≠ f0│ → .config/app/f07  overwrites                                              │          │
+│      ≠ f0│ → .config/app/f08  overwrites                                              │          │
+│      ≠ f0│ → .config/app/f09  overwrites                                              │          │
+│      ≠ f0│ → .config/app/f10  overwrites                                              │          │
+│      ≠ f1│ → .config/app/f11  overwrites                                              │          │
+│      ≠ f1│ → .config/app/f12  overwrites                                              │          │
+│      ≠ f1│                                                                            │          │
+│      ≠ f1│                          [ Cancel ]   [ Confirm ]                          │          │
+╰──────────╰────────────────────────────────────────────────────────────────────────────╯──────────╯
+ y confirm  n/esc cancel  tab focus  enter press  j/k scroll
+-- styles --
+ 0: 0-4 cyan+bold | 53-55 dim | 58-61 yellow | 64-66 dim | 69-71 dim | 75-85 bold | 87-99 dim
+ 1: 1-9 bold | 12-34 bold | 89-99 dim
+ 2: 1-1 cyan+rev+bold | 2-4 rev | 5-10 rev+bold | 88-88 dim | 99-99 dim
+ 3: 1-1 cyan+bold | 7-9 bold | 12-67 dim | 99-99 dim
+ 4: 1-1 cyan+bold | 7-7 yellow | 99-99 dim
+ 5: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 99-99 dim
+ 6: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 99-99 dim
+ 7: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 99-99 dim
+ 8: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 99-99 dim
+ 9: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+10: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+11: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+12: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+13: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+14: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+15: 1-1 cyan+bold | 7-7 yellow | 32-41 yellow | 88-88 dim | 99-99 dim
+16: 1-1 cyan+bold | 7-7 yellow | 88-88 dim | 99-99 dim
+17: 1-1 cyan+bold | 7-7 yellow | 51-61 rev+bold | 88-88 dim | 99-99 dim
+18: 89-99 dim
+19: 1-1 bold | 2-9 dim | 12-16 bold | 17-23 dim | 26-28 bold | 29-34 dim | 37-41 bold | 42-47 dim | 50-52 bold | 53-59 dim
