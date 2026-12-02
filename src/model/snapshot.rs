@@ -325,7 +325,9 @@ mod tests {
         let fx = Fixture::new();
         let env = fx.env();
         let name = std::ffi::OsStr::from_bytes(b"caf\xe9.conf");
-        std::fs::write(env.repo_home.join(name), "x").unwrap();
+        if !crate::testsupport::write_non_utf8_or_skip(&env.repo_home.join(name), b"x") {
+            return;
+        }
         std::fs::write(env.home.join(name), "x").unwrap();
         let mut sync = SyncState::new();
         let snap = scan_tracked(&env, &mut sync);

@@ -1294,7 +1294,9 @@ mod tests {
         let name = std::ffi::OsStr::from_bytes(b"caf\xe9");
         let r = RelPath::new(name).unwrap();
         let path = env.home.join(name);
-        fs::write(&path, "old").unwrap();
+        if !crate::testsupport::write_non_utf8_or_skip(&path, b"old") {
+            return;
+        }
         let mut b = BackupBatch::new(&env);
         let i = b
             .begin_save(Side::System, &r, Action::Overwritten, &path, None)

@@ -750,7 +750,10 @@ mod tests {
         use std::os::unix::ffi::OsStrExt;
         let fx = Fixture::new();
         let env = fx.env();
-        fs::write(env.home.join(std::ffi::OsStr::from_bytes(b".caf\xe9")), "x").unwrap();
+        let path = env.home.join(std::ffi::OsStr::from_bytes(b".caf\xe9"));
+        if !crate::testsupport::write_non_utf8_or_skip(&path, b"x") {
+            return;
+        }
         let got = list(&fx, None, false);
         assert_eq!(got.len(), 1);
         assert!(got[0].rel.to_str().is_none());

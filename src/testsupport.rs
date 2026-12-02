@@ -21,6 +21,20 @@ pub(crate) struct Fixture {
     config_path: PathBuf,
 }
 
+/// Write a file whose name is not valid UTF-8. Returns `false` (and the test
+/// should return early) on file systems that refuse such names, like APFS on
+/// macOS (`EILSEQ`); there the case the test covers cannot occur.
+pub(crate) fn write_non_utf8_or_skip(path: &Path, bytes: &[u8]) -> bool {
+    match fs::write(path, bytes) {
+        Ok(()) => true,
+        Err(e) if e.raw_os_error() == Some(libc::EILSEQ) => {
+            eprintln!("skipped: this file system rejects non-UTF-8 file names");
+            false
+        }
+        Err(e) => panic!("write {}: {e}", path.display()),
+    }
+}
+
 fn write_file(path: &Path, bytes: &[u8]) {
     fs::create_dir_all(path.parent().expect("parent")).expect("create parents");
     fs::write(path, bytes).expect("write fixture file");
